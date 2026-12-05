@@ -64,3 +64,8 @@ pnpm-debug.log*
 .parcel-cache/
 .turbo/
 *.local
+
+# Frontend Mentor starter files
+design/
+AGENTS.md
+CLAUDE.md
