@@ -11,7 +11,6 @@ This is a solution to the [Social links profile challenge on Frontend Mentor](ht
   - [Built with](#built-with)
   - [What I learned](#what-i-learned)
   - [Continued development](#continued-development)
-  - [AI Collaboration](#ai-collaboration)
 - [Author](#author)
 
 ## Overview
@@ -62,13 +61,6 @@ so keyboard users see the same state as mouse users:
 
 I want to stop using `position: absolute` to center things,
 and get better at the difference between `max-width` and `min-width`.
-
-### AI Collaboration
-
-I built the first version myself. Then I used Claude to review it.
-It explained the problems in my code and wrote some of the fixes,
-like the sizes and the centering. I applied them and made sure
-I understood each change.
 
 ## Author
 
