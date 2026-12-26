@@ -58,6 +58,7 @@ main {
 
 .header img {
   width: 8.8rem;
+  height: auto;
   margin-bottom: 2.4rem;
   border-radius: 50%;
 }
