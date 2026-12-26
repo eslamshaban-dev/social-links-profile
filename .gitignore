@@ -67,5 +67,6 @@ pnpm-debug.log*
 
 # Frontend Mentor starter files
 design/
-AGENTS.md
-CLAUDE.md
+*.md
+!README.md
+!style-guide.md
